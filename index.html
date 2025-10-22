@@ -29,8 +29,8 @@
       <section class="hero">
         <!-- Hero / Hjem -->
         <div>
-          <h1>Velkommen!</h1>
-          <p>
+          <h1 id="heroTitle">Velkommen!</h1>
+          <p id="heroDescription">
             Lorem ipsum dolor, sit amet consectetur adipisicing elit.
             Repellendus, quasi.
           </p>
@@ -42,23 +42,28 @@
         <!-- Om meg -->
         <img src="" alt="Bildet kommer" />
         <div>
-          <h2>Om meg</h2>
-          <p>
+          <h2 id="aboutTitle">Om meg</h2>
+          <p id="aboutDescription">
             Lorem ipsum dolor, sit amet consectetur adipisicing elit.
             Repellendus, quasi.
           </p>
+          <button id="colorChange">Skift farge</button>
         </div>
       </section>
 
       <section class="projects">
         <!-- Prosjekter -->
-        <div class="projectCard">
+        <div>
           <h3>Prosjekt 1</h3>
-          <p>
-            Lorem ipsum dolor, sit amet consectetur adipisicing elit.
-            Repellendus, quasi.
-          </p>
-          <img src="" alt="Bildet kommer" />
+          <button id="openCard">Åpne</button>
+          <button id="closeCard">Steng</button>
+          <div id="projectCardOne" class="hidden">
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+              Repellendus, quasi.
+            </p>
+            <img src="" alt="Bildet kommer" />
+          </div>
         </div>
 
         <div class="projectCard">

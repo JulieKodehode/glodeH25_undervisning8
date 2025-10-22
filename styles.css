@@ -53,8 +53,20 @@ img {
   border: 1px solid black;
 }
 
+.hidden {
+  display: none;
+}
+
 .logo {
   height: 32px;
   width: 32px;
   background-color: white;
+}
+
+.textBox {
+  color: green;
+}
+
+.title {
+  text-transform: uppercase;
 }
